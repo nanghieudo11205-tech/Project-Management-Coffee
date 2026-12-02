@@ -130,7 +130,7 @@ GO
 
 -- Tài khoản Admin mặc định (mật khẩu 'admin123' đã mã hóa BCrypt; hãy đổi sau khi triển khai)
 INSERT INTO Account (username, password, role)
-VALUES ('admin', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'ADMIN');
+VALUES ('admin', '#admin123', 'ADMIN');
 
 -- Danh mục
 INSERT INTO Category (name, description) VALUES
@@ -140,11 +140,16 @@ INSERT INTO Category (name, description) VALUES
 
 -- Bàn
 INSERT INTO CafeTable (name, status) VALUES
-(N'Bàn 1',   'AVAILABLE'),
-(N'Bàn 2',   'AVAILABLE'),
-(N'Bàn 3',   'AVAILABLE'),
-(N'Bàn 4',   'AVAILABLE'),
-(N'Bàn VIP', 'AVAILABLE');
+(N'Bàn 1',     'AVAILABLE'),
+(N'Bàn 2',     'AVAILABLE'),
+(N'Bàn 3',     'AVAILABLE'),
+(N'Bàn 4',     'AVAILABLE'),
+(N'Bàn VIP 1', 'AVAILABLE'),
+(N'Bàn 5',     'AVAILABLE'),
+(N'Bàn 6',     'AVAILABLE'),
+(N'Bàn 7',     'AVAILABLE'),
+(N'Bàn 8',     'AVAILABLE'),
+(N'Bàn VIP 2', 'AVAILABLE');
 
 -- Sản phẩm
 INSERT INTO Product (name, price, image_url, category_id, is_available) VALUES

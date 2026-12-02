@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net" agent="draw.io" version="24.7.17">
+  <diagram id="dfd-1-6-revenue" name="DFD Mức 1.6 - Thống kê &amp; Báo cáo Doanh thu">
+    <mxGraphModel dx="1422" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="820" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title" value="SƠ ĐỒ DFD MỨC 1 (6.0) - PHÂN HỆ THỐNG KÊ &amp; BÁO CÁO DOANH THU" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=18;fontStyle=1;fontColor=#1B4F72;" vertex="1" parent="1">
+          <mxGeometry x="340" y="20" width="760" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="box" value="6.0 THỐNG KÊ &amp; BÁO CÁO DOANH THU (RevenueController / OrderController)" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#F8F9F9;strokeColor=#2874A6;strokeWidth=2;dashed=1;fontSize=14;fontStyle=1;fontColor=#1B4F72;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="380" y="75" width="940" height="690" as="geometry" />
+        </mxCell>
+
+        <!-- Actors -->
+        <mxCell id="admin" value="Quản trị viên&lt;br&gt;(ADMIN)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#EAF2F8;strokeColor=#2874A6;strokeWidth=1.5;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="130" width="50" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="manager" value="Quản lý&lt;br&gt;(MANAGER)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#EAF2F8;strokeColor=#2874A6;strokeWidth=1.5;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="360" width="50" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="staff" value="Nhân viên&lt;br&gt;(EMPLOYEE / STAFF)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#EAF2F8;strokeColor=#2874A6;strokeWidth=1.5;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="590" width="50" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Sub-processes -->
+        <mxCell id="p61" value="6.1&lt;br&gt;Thống kê doanh thu theo&lt;br&gt;ngày/tuần/tháng/năm" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#1E8449;strokeWidth=2;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="140" width="220" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p62" value="6.2&lt;br&gt;Thống kê top sản phẩm&lt;br&gt;bán chạy (/top-products)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#1E8449;strokeWidth=2;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="350" width="220" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p63" value="6.3&lt;br&gt;Xem Dashboard &amp; Chi tiết&lt;br&gt;doanh thu / giao dịch" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#1E8449;strokeWidth=2;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="560" width="220" height="100" as="geometry" />
+        </mxCell>
+
+        <!-- Data Stores -->
+        <mxCell id="d3" value="D3: Category &amp; Product" style="shape=partialRectangle;top=1;bottom=1;left=0;right=0;fillColor=#FEF9E7;strokeColor=#B7950B;strokeWidth=1.8;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="210" width="220" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d5" value="D5: Orders &amp; OrderDetail" style="shape=partialRectangle;top=1;bottom=1;left=0;right=0;fillColor=#FEF9E7;strokeColor=#B7950B;strokeWidth=1.8;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="390" width="220" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d6" value="D6: Payment" style="shape=partialRectangle;top=1;bottom=1;left=0;right=0;fillColor=#FEF9E7;strokeColor=#B7950B;strokeWidth=1.8;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="580" width="220" height="52" as="geometry" />
+        </mxCell>
+
+        <!-- Actor Flows -->
+        <mxCell id="e1" value="Chọn kỳ (day/week/month/year) ⇄ RevenueDTO" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#2874A6;strokeWidth=1.2;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.35;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="admin" target="p61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="Xem chi tiết doanh thu ⇄ Dashboard" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#2874A6;strokeWidth=1.2;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.2;entryDx=0;entryDy=0;" edge="1" parent="1" source="admin" target="p63">
+          <mxGeometry x="-0.25" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="Yêu cầu thống kê ⇄ Biểu đồ doanh thu" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1B4F72;strokeWidth=1.2;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="manager" target="p61">
+          <mxGeometry x="-0.2" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="Xem top món ⇄ TopProductDTO" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1B4F72;strokeWidth=1.2;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="manager" target="p62">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="Xem chi tiết giao dịch ⇄ Báo cáo" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1B4F72;strokeWidth=1.2;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.8;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="manager" target="p63">
+          <mxGeometry x="-0.1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="Xem top món bán chạy ⇄ TopProductDTO" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#117A65;strokeWidth=1.2;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.4;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="staff" target="p62">
+          <mxGeometry x="-0.2" relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Data Store Flows -->
+        <mxCell id="d5_p61" value="Tổng hợp đơn status = PAID" style="endArrow=classic;html=1;strokeColor=#B7950B;strokeWidth=1.2;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.2;exitDx=0;exitDy=0;entryX=1;entryY=0.55;entryDx=0;entryDy=0;" edge="1" parent="1" source="d5" target="p61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d3_p62" value="Thông tin tên món, giá" style="endArrow=classic;html=1;strokeColor=#B7950B;strokeWidth=1.2;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.65;exitDx=0;exitDy=0;entryX=0.95;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="d3" target="p62">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d5_p62" value="Tổng hợp số lượng từ OrderDetail" style="endArrow=classic;html=1;strokeColor=#B7950B;strokeWidth=1.2;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.55;entryDx=0;entryDy=0;" edge="1" parent="1" source="d5" target="p62">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d5_p63" value="Chi tiết hóa đơn &amp; tổng tiền" style="endArrow=classic;html=1;strokeColor=#B7950B;strokeWidth=1.2;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=0.95;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="d5" target="p63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d6_p63" value="Phương thức CASH/BANKING &amp; thời gian" style="endArrow=classic;html=1;strokeColor=#B7950B;strokeWidth=1.2;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.55;entryDx=0;entryDy=0;" edge="1" parent="1" source="d6" target="p63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

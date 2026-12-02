@@ -1,0 +1,463 @@
+<mxfile host="app.diagrams.net" agent="draw.io" version="24.7.17">
+  <diagram id="sequence-login-coffee-chill" name="Sequence Diagram - Dang nhap Coffee Chill">
+    <mxGraphModel dx="1422" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="2260" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="SEQUENCE DIAGRAM - DANG NHAP COFFEE CHILL" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=18;fontStyle=1;fontColor=#1B4F72;" vertex="1" parent="1">
+          <mxGeometry x="620" y="15" width="560" height="35" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== PARTICIPANTS ==================== -->
+        <mxCell id="p_user" value="Nguoi dung" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#F4F6F7;strokeColor=#566573;strokeWidth=1.5;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="65" width="40" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_ui" value="Login UI&lt;br&gt;(Next.js)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2F8;strokeColor=#2874A6;strokeWidth=1.5;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="275" y="85" width="150" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_ctrl" value="Auth Controller" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2F8;strokeColor=#2874A6;strokeWidth=1.5;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="525" y="85" width="150" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_svc" value="Auth Service" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2F8;strokeColor=#2874A6;strokeWidth=1.5;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="785" y="85" width="150" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_repo" value="Account Repository" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=8;fillColor=#EAF2F8;strokeColor=#2874A6;strokeWidth=1.5;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="80" width="160" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_db" value="Database" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=8;fillColor=#EAF2F8;strokeColor=#2874A6;strokeWidth=1.5;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="80" width="140" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_google" value="Google OAuth2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2F8;strokeColor=#2874A6;strokeWidth=1.5;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1545" y="85" width="150" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== LIFELINES ==================== -->
+        <mxCell id="l_user" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#85929E;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="155" as="sourcePoint" />
+            <mxPoint x="110" y="2210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_ui" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#85929E;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="135" as="sourcePoint" />
+            <mxPoint x="350" y="2210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_ctrl" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#85929E;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="135" as="sourcePoint" />
+            <mxPoint x="600" y="2210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_svc" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#85929E;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="135" as="sourcePoint" />
+            <mxPoint x="860" y="2210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_repo" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#85929E;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="135" as="sourcePoint" />
+            <mxPoint x="1120" y="2210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_db" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#85929E;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1370" y="135" as="sourcePoint" />
+            <mxPoint x="1370" y="2210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_google" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#85929E;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1620" y="135" as="sourcePoint" />
+            <mxPoint x="1620" y="2210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== ALT FRAMES ==================== -->
+        <!-- Outer alt -->
+        <mxCell id="alt_main" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=45;height=24;fillColor=none;strokeColor=#566573;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="45" y="255" width="1690" height="1925" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_main_lbl" value="[Dang nhap tai khoan / mat khau]" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;fontColor=#1B4F72;" vertex="1" parent="1">
+          <mxGeometry x="98" y="255" width="260" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_main_div" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#566573;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="45" y="1295" as="sourcePoint" />
+            <mxPoint x="1735" y="1295" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt_main_else_lbl" value="[Dang nhap Google OAuth2]" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;fontColor=#1B4F72;" vertex="1" parent="1">
+          <mxGeometry x="55" y="1297" width="220" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- Nested alt 1: Tai khoan ton tai -->
+        <mxCell id="alt_acc" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=45;height=24;fillColor=none;strokeColor=#2874A6;strokeWidth=1.3;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="70" y="620" width="1080" height="655" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_acc_lbl" value="[Tai khoan ton tai]" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;fontColor=#2874A6;" vertex="1" parent="1">
+          <mxGeometry x="122" y="620" width="180" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_acc_div" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#2874A6;strokeWidth=1.1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="1145" as="sourcePoint" />
+            <mxPoint x="1150" y="1145" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt_acc_else_lbl" value="[Khong tim thay tai khoan]" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;fontColor=#2874A6;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1147" width="200" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- Nested alt 2: Mat khau hop le -->
+        <mxCell id="alt_pwd" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=40;height=22;fillColor=none;strokeColor=#1E8449;strokeWidth=1.2;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="85" y="730" width="1020" height="395" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_pwd_lbl" value="[Mat khau hop le]" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;fontColor=#1E8449;" vertex="1" parent="1">
+          <mxGeometry x="132" y="730" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_pwd_div" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#1E8449;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="85" y="1015" as="sourcePoint" />
+            <mxPoint x="1105" y="1015" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt_pwd_else_lbl" value="[Mat khau khong hop le]" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;fontColor=#1E8449;" vertex="1" parent="1">
+          <mxGeometry x="95" y="1017" width="190" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Nested alt 3: Xac thuc Google thanh cong -->
+        <mxCell id="alt_gg" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=45;height=24;fillColor=none;strokeColor=#2874A6;strokeWidth=1.3;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1665" width="1360" height="490" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_gg_lbl" value="[Xac thuc Google thanh cong]" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;fontColor=#2874A6;" vertex="1" parent="1">
+          <mxGeometry x="122" y="1665" width="230" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_gg_div" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#2874A6;strokeWidth=1.1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="2025" as="sourcePoint" />
+            <mxPoint x="1430" y="2025" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt_gg_else_lbl" value="[Xac thuc Google that bai]" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;fontColor=#2874A6;" vertex="1" parent="1">
+          <mxGeometry x="80" y="2027" width="200" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== MESSAGES (AUTONUMBER 1..43) ==================== -->
+        <mxCell id="m1" value="1. Mo trang dang nhap" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="185" as="sourcePoint" />
+            <mxPoint x="350" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" value="2. Hien thi form dang nhap" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="225" as="sourcePoint" />
+            <mxPoint x="110" y="225" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Branch 1: Tai khoan / Mat khau -->
+        <mxCell id="m3" value="3. Nhap username va password" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="310" as="sourcePoint" />
+            <mxPoint x="350" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4" value="4. Nhan nut Dang nhap" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="350" as="sourcePoint" />
+            <mxPoint x="350" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m5" value="5. Gui yeu cau dang nhap" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="390" as="sourcePoint" />
+            <mxPoint x="600" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6" value="6. authenticate(username, password)" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="430" as="sourcePoint" />
+            <mxPoint x="860" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m7" value="7. Tim tai khoan theo username" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="470" as="sourcePoint" />
+            <mxPoint x="1120" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m8" value="8. Truy van Account" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="510" as="sourcePoint" />
+            <mxPoint x="1370" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m9" value="9. Thong tin tai khoan" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1370" y="550" as="sourcePoint" />
+            <mxPoint x="1120" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m10" value="10. Tra ve Account" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="590" as="sourcePoint" />
+            <mxPoint x="860" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Self-call: Kiem tra mat khau BCrypt -->
+        <mxCell id="m11" value="11. Kiem tra mat khau BCrypt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;align=left;" edge="1" parent="1">
+          <mxGeometry x="0.1" y="15" relative="1" as="geometry">
+            <mxPoint x="860" y="672" as="sourcePoint" />
+            <mxPoint x="860" y="704" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="910" y="672" />
+              <mxPoint x="910" y="704" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Self-calls: Trang thai, Vai tro, JWT -->
+        <mxCell id="m12" value="12. Kiem tra trang thai tai khoan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;align=left;" edge="1" parent="1">
+          <mxGeometry x="0.1" y="15" relative="1" as="geometry">
+            <mxPoint x="860" y="775" as="sourcePoint" />
+            <mxPoint x="860" y="803" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="910" y="775" />
+              <mxPoint x="910" y="803" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m13" value="13. Xac dinh vai tro" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;align=left;" edge="1" parent="1">
+          <mxGeometry x="0.1" y="15" relative="1" as="geometry">
+            <mxPoint x="860" y="822" as="sourcePoint" />
+            <mxPoint x="860" y="850" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="910" y="822" />
+              <mxPoint x="910" y="850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m14" value="14. Tao JWT Token" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;align=left;" edge="1" parent="1">
+          <mxGeometry x="0.1" y="15" relative="1" as="geometry">
+            <mxPoint x="860" y="868" as="sourcePoint" />
+            <mxPoint x="860" y="896" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="910" y="868" />
+              <mxPoint x="910" y="896" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="m15" value="15. Tra ve token va thong tin nguoi dung" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="925" as="sourcePoint" />
+            <mxPoint x="600" y="925" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m16" value="16. Tra ket qua dang nhap thanh cong" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="960" as="sourcePoint" />
+            <mxPoint x="350" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m17" value="17. Chuyen den giao dien theo vai tro" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="995" as="sourcePoint" />
+            <mxPoint x="110" y="995" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- else: Mat khau khong hop le -->
+        <mxCell id="m18" value="18. Bao loi xac thuc" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="1048" as="sourcePoint" />
+            <mxPoint x="600" y="1048" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m19" value="19. Tra thong bao dang nhap that bai" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="1078" as="sourcePoint" />
+            <mxPoint x="350" y="1078" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m20" value="20. Hien thi loi dang nhap" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="1108" as="sourcePoint" />
+            <mxPoint x="110" y="1108" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- else: Khong tim thay tai khoan -->
+        <mxCell id="m21" value="21. Bao loi khong tim thay tai khoan" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="1182" as="sourcePoint" />
+            <mxPoint x="600" y="1182" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m22" value="22. Tra thong bao loi" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="1215" as="sourcePoint" />
+            <mxPoint x="350" y="1215" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m23" value="23. Hien thi loi dang nhap" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="1248" as="sourcePoint" />
+            <mxPoint x="110" y="1248" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Branch 2: Google OAuth2 -->
+        <mxCell id="m24" value="24. Chon Dang nhap bang Google" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="1338" as="sourcePoint" />
+            <mxPoint x="350" y="1338" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m25" value="25. Yeu cau xac thuc Google" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry x="-0.5" relative="1" as="geometry">
+            <mxPoint x="350" y="1378" as="sourcePoint" />
+            <mxPoint x="1620" y="1378" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m26" value="26. Hien thi trang xac thuc" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry x="0.55" relative="1" as="geometry">
+            <mxPoint x="1620" y="1418" as="sourcePoint" />
+            <mxPoint x="110" y="1418" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m27" value="27. Chon tai khoan Google va dong y" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry x="-0.55" relative="1" as="geometry">
+            <mxPoint x="110" y="1458" as="sourcePoint" />
+            <mxPoint x="1620" y="1458" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m28" value="28. Tra ket qua OAuth2" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry x="0.5" relative="1" as="geometry">
+            <mxPoint x="1620" y="1498" as="sourcePoint" />
+            <mxPoint x="350" y="1498" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m29" value="29. Gui ket qua xac thuc" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="1538" as="sourcePoint" />
+            <mxPoint x="600" y="1538" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m30" value="30. Xu ly thong tin Google" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="1578" as="sourcePoint" />
+            <mxPoint x="860" y="1578" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m31" value="31. Kiem tra ket qua xac thuc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;align=left;" edge="1" parent="1">
+          <mxGeometry x="0.1" y="15" relative="1" as="geometry">
+            <mxPoint x="860" y="1612" as="sourcePoint" />
+            <mxPoint x="860" y="1642" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="910" y="1612" />
+              <mxPoint x="910" y="1642" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Nested alt Google OK -->
+        <mxCell id="m32" value="32. Tim tai khoan tuong ung" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="1715" as="sourcePoint" />
+            <mxPoint x="1120" y="1715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m33" value="33. Truy van Account" style="endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="1750" as="sourcePoint" />
+            <mxPoint x="1370" y="1750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m34" value="34. Thong tin tai khoan" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1370" y="1785" as="sourcePoint" />
+            <mxPoint x="1120" y="1785" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m35" value="35. Tra ve Account" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="1820" as="sourcePoint" />
+            <mxPoint x="860" y="1820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m36" value="36. Kiem tra trang thai va vai tro" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;align=left;" edge="1" parent="1">
+          <mxGeometry x="0.1" y="15" relative="1" as="geometry">
+            <mxPoint x="860" y="1848" as="sourcePoint" />
+            <mxPoint x="860" y="1876" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="910" y="1848" />
+              <mxPoint x="910" y="1876" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m37" value="37. Tao JWT Token" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;align=left;" edge="1" parent="1">
+          <mxGeometry x="0.1" y="15" relative="1" as="geometry">
+            <mxPoint x="860" y="1892" as="sourcePoint" />
+            <mxPoint x="860" y="1920" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="910" y="1892" />
+              <mxPoint x="910" y="1920" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m38" value="38. Tra ve token va thong tin nguoi dung" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="1946" as="sourcePoint" />
+            <mxPoint x="600" y="1946" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m39" value="39. Tra ket qua dang nhap thanh cong" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="1976" as="sourcePoint" />
+            <mxPoint x="350" y="1976" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m40" value="40. Chuyen den giao dien theo vai tro" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="2006" as="sourcePoint" />
+            <mxPoint x="110" y="2006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- else: Xac thuc Google that bai -->
+        <mxCell id="m41" value="41. Bao loi xac thuc Google" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="2060" as="sourcePoint" />
+            <mxPoint x="600" y="2060" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m42" value="42. Tra thong bao loi" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="2095" as="sourcePoint" />
+            <mxPoint x="350" y="2095" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m43" value="43. Hien thi dang nhap that bai" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#34495E;strokeWidth=1.3;fontSize=11;labelBackgroundColor=#FFFFFF;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="2130" as="sourcePoint" />
+            <mxPoint x="110" y="2130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
