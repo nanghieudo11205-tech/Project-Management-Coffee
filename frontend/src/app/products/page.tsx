@@ -498,7 +498,7 @@ export default function ProductsPage() {
                   <input
                     required
                     min={1}
-                    step="1000"
+                    step="1"
                     type="number"
                     className="w-full px-3 py-2 border border-slate-200 rounded-xl focus:ring-2 focus:ring-amber-500 outline-none text-sm"
                     value={formData.price}

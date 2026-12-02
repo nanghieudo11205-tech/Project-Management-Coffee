@@ -140,16 +140,16 @@ INSERT INTO Category (name, description) VALUES
 
 -- Bàn
 INSERT INTO CafeTable (name, status) VALUES
-(N'Bàn 1',     'AVAILABLE'),
-(N'Bàn 2',     'AVAILABLE'),
-(N'Bàn 3',     'AVAILABLE'),
-(N'Bàn 4',     'AVAILABLE'),
-(N'Bàn VIP 1', 'AVAILABLE'),
-(N'Bàn 5',     'AVAILABLE'),
-(N'Bàn 6',     'AVAILABLE'),
-(N'Bàn 7',     'AVAILABLE'),
-(N'Bàn 8',     'AVAILABLE'),
-(N'Bàn VIP 2', 'AVAILABLE');
+(N'Bàn 1', 'AVAILABLE'),
+(N'Bàn 2', 'AVAILABLE'),
+(N'Bàn 3', 'AVAILABLE'),
+(N'Bàn 4', 'AVAILABLE'),
+(N'Bàn 5', 'AVAILABLE'),
+(N'Bàn 6', 'AVAILABLE'),
+(N'Bàn 7', 'AVAILABLE'),
+(N'Bàn 8', 'AVAILABLE'),
+(N'Bàn 9', 'AVAILABLE'),
+(N'Bàn 10', 'AVAILABLE');
 
 -- Sản phẩm
 INSERT INTO Product (name, price, image_url, category_id, is_available) VALUES
